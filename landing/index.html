@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="KasKo — saiba quanto do seu dinheiro está parado na rua, em caixas e cascos, e com qual cliente.">
+<title>KasKo — seu dinheiro parado na rua, sob controle</title>
+<link rel="icon" href="../icons/kasko.svg" type="image/svg+xml">
+<style>
+:root{--bg:#0a0a0a;--card:#161616;--card2:#1f1f1f;--txt:#f5f5f5;--mut:#a3a3a3;--red:#e10600;--red2:#ff2a1f;--line:#2a2a2a;--warn:#f59e0b}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:20px 0;display:flex;justify-content:space-between;align-items:center}
+.marca{display:flex;gap:12px;align-items:center;font-weight:900;font-size:24px}
+.logo{width:46px;height:46px;border-radius:12px;background:var(--red);display:grid;place-items:center;color:#fff;font-size:26px;box-shadow:0 0 22px rgba(225,6,0,.5)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:44px 0 64px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.05;margin:0 0 18px}
+h1 .vermelho{color:var(--red2)}
+.sub{color:var(--mut);font-size:19px;line-height:1.55;margin:0 0 28px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:800;padding:16px 26px;border-radius:14px;margin:0 10px 12px 0;box-shadow:0 0 24px rgba(225,6,0,.4)}
+.btn.sec{background:transparent;border:1px solid var(--line);color:var(--txt);box-shadow:none}
+section{padding:52px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.6vw,38px);margin:0 0 14px}
+.lead{color:var(--mut);font-size:17px;line-height:1.6;max-width:720px}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+@media(max-width:820px){.grade{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card .passo{color:var(--red2);font-weight:900;font-size:14px;letter-spacing:1px}
+.card h3{margin:8px 0;font-size:20px}.card p{color:var(--mut);line-height:1.55;margin:0}
+.numero{font-size:40px;font-weight:900}
+.fone{width:300px;max-width:88vw;margin:0 auto;background:#111;border:2px solid #333;border-radius:38px;padding:14px;box-shadow:0 30px 70px rgba(0,0,0,.65)}
+.tela{background:#0a0a0a;border-radius:26px;padding:18px 16px;min-height:520px}
+.tela .faixa{background:#2a1503;color:#fbbf24;font-size:11px;text-align:center;border-radius:8px;padding:6px;margin-bottom:14px}
+.tela h4{margin:0 0 12px;font-size:19px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;margin-bottom:10px}
+.mini small{color:var(--mut);display:block}
+.mini .n{font-size:27px;font-weight:900}
+.linha{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tag{background:#3a0a08;color:#ff8a80;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:800}
+.menu-demo{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:14px;text-align:center;font-size:10px;color:var(--mut)}
+.menu-demo span{padding:8px 0;border-radius:9px;background:var(--card2)}
+.menu-demo .ativo{background:var(--red);color:#fff;font-weight:800}
+ul.lista{color:var(--mut);line-height:1.9;font-size:16px;padding-left:20px}
+ul.lista strong{color:var(--txt)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer}
+details p{color:var(--mut);line-height:1.6}
+footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mut);line-height:1.7;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="marca"><span class="logo">K</span> KasKo</div>
+  <a class="btn sec" style="margin:0" href="../">Abrir o app</a>
+</header>
+
+<div class="hero">
+  <div>
+    <h1>Saiba quanto do seu dinheiro está <span class="vermelho">parado na rua</span>, em caixas e cascos — e com qual cliente.</h1>
+    <p class="sub">Caixa plástica, vasilhame, palete e freezer saem na entrega e somem no cliente. O KasKo registra o que você deixou e o que recolheu, e mostra o saldo de cada cliente em unidades e em reais.</p>
+    <a class="btn" href="../">Testar demonstração</a>
+    <a class="btn sec" id="ctaWhats" href="#" target="_blank" rel="noopener">Piloto por convite — fale com a gente</a>
+    <p class="sub" style="font-size:14px">Funciona no celular, mesmo sem internet depois de abrir. Versão de teste: os dados ficam no aparelho, com backup exportável.</p>
+  </div>
+  <div class="fone" aria-label="Tela de demonstração do KasKo">
+    <div class="tela">
+      <div class="faixa">Dados fictícios — demonstração</div>
+      <h4>Na rua agora</h4>
+      <div class="mini"><small>Itens com clientes</small><div class="n">186</div><small>R$ 6.510,00 em reposição</small></div>
+      <div class="mini"><small>Parados há 30+ dias</small><div class="n" style="color:var(--red2)">5</div><small>hora de cobrar a devolução</small></div>
+      <div class="mini linha"><span><strong>Mercado Bom Preço</strong><small>Caixa plástica</small></span><span style="text-align:right"><strong>14 un</strong><br><span class="tag">5 há 35 dias</span></span></div>
+      <div class="mini linha"><span><strong>Padaria Pão Dourado</strong><small>Caixa plástica</small></span><strong>30 un</strong></div>
+      <div class="menu-demo"><span class="ativo">Início</span><span>Clientes</span><span>Movimentar</span><span>Parados</span><span>Mais</span></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <h2>Quantas caixas você repôs este ano?</h2>
+  <p class="lead">Se a resposta está num caderno — ou na memória do entregador — parte do seu dinheiro está parada na rua sem você saber onde. Uma caixa de R$ 35 que some por semana são mais de R$ 1.800 por ano. O KasKo transforma isso em número, por cliente.</p>
+</section>
+
+<section>
+  <h2>Como funciona</h2>
+  <div class="grade">
+    <div class="card"><div class="passo">PASSO 1</div><h3>Deixei</h3><p>Na entrega, registre quantas caixas, cascos ou freezers ficaram com o cliente. Leva segundos, funciona offline.</p></div>
+    <div class="card"><div class="passo">PASSO 2</div><h3>Recolhi</h3><p>Na mesma tela, registre o que voltou. O app mostra a prévia: “Saldo: 14 → 16”. Quem recebeu fica registrado, com foto se quiser.</p></div>
+    <div class="card"><div class="passo">PASSO 3</div><h3>Saldo</h3><p>Veja quanto cada cliente deve, em unidades e em reais, o que está parado há 7, 15 ou 30+ dias, e mande o comprovante pronto no WhatsApp.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Para quem é</h2>
+  <p class="lead">Distribuidoras e comércios que deixam item retornável ou comodato com o cliente:</p>
+  <ul class="lista">
+    <li><strong>Água mineral</strong> — galões e vasilhames</li>
+    <li><strong>Bebidas e gelo</strong> — engradados, cascos e freezers em comodato</li>
+    <li><strong>Hortifruti</strong> — caixas plásticas que circulam entre CEASA, loja e cliente</li>
+    <li><strong>Quem usa palete retornável</strong> em entrega recorrente</li>
+  </ul>
+</section>
+
+<section>
+  <h2>O que já funciona — e o que vem depois</h2>
+  <div class="grade" style="grid-template-columns:1fr 1fr">
+    <div class="card"><h3>Já funciona nesta versão</h3>
+      <ul class="lista">
+        <li>Deixei / Recolhi offline, saldo por cliente em R$</li>
+        <li>Parados há 7, 15 e 30+ dias (o mais antigo primeiro)</li>
+        <li>Comprovante e cobrança prontos para o WhatsApp</li>
+        <li>Foto de quem recebeu, correção com estorno, baixa de perdido/quebrado</li>
+        <li>Backup exportável dos dados</li>
+      </ul></div>
+    <div class="card"><h3>Planejado, sem data prometida</h3>
+      <ul class="lista">
+        <li>Nuvem e equipe (vários aparelhos na mesma empresa)</li>
+        <li>Login por entregador e gestor</li>
+        <li>Relatórios por período</li>
+      </ul>
+      <p>Hoje é <strong>piloto por convite</strong>: poucas empresas, acompanhamento de perto. Fale com a gente para entrar.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Perguntas diretas</h2>
+  <details><summary>Funciona sem internet?</summary><p>Sim, depois da primeira abertura. O registro na entrega é feito no aparelho e fica salvo nele. Você pode instalar na tela inicial do celular.</p></details>
+  <details><summary>Onde ficam meus dados?</summary><p>Nesta versão, só no seu aparelho. Por isso o app pede backup toda semana: um arquivo que você exporta e guarda onde quiser. Nuvem está planejada, mas ainda não existe — não vamos fingir que existe.</p></details>
+  <details><summary>E se eu perder o celular?</summary><p>Com o backup exportado, você restaura os dados em outro aparelho. Sem backup, os dados desta versão se perdem com o aparelho. É a limitação mais importante do piloto, e ela é dita antes, não depois.</p></details>
+  <details><summary>Preciso trocar meu sistema/ERP?</summary><p>Não. O KasKo cuida só dos retornáveis e comodatos — a parte que costuma ficar na planilha ou no caderno. Ele não emite nota, não controla estoque e não substitui seu ERP.</p></details>
+  <details><summary>Quanto custa?</summary><p>O piloto é por convite e as condições são conversadas direto com você, sem pegadinha. Chame no WhatsApp.</p></details>
+</section>
+
+<section>
+  <h2>Quem está por trás</h2>
+  <p class="lead">O KasKo é feito pelo <strong>Vitor</strong>, de Várzea Grande/Cuiabá (MT), que trabalhou com estoque, conferência e depósito no varejo e viu de perto caixa e vasilhame sumirem sem ninguém saber com quem estavam. O piloto é acompanhado de perto, empresa por empresa.</p>
+  <a class="btn" id="ctaWhats2" href="#" target="_blank" rel="noopener">Falar com o Vitor no WhatsApp</a>
+  <a class="btn sec" href="../">Testar demonstração</a>
+</section>
+
+<footer>
+  <p><strong>Privacidade (simples):</strong> nesta versão, os dados que você cadastra ficam no seu aparelho. O KasKo não envia seus clientes, saldos ou fotos para servidor nenhum. O comprovante só sai do aparelho quando você abre o WhatsApp ou copia o texto.</p>
+  <p><strong>Termos (simples):</strong> versão de teste, oferecida como está, para piloto por convite. Faça backup dos seus dados. Funcionalidades planejadas (nuvem/equipe) não fazem parte desta versão e não têm data garantida.</p>
+  <p>KasKo · Várzea Grande/Cuiabá — MT</p>
+</footer>
+</div>
+<script>
+// EDITÁVEL: troque pelo WhatsApp comercial (55 + DDD + número).
+const WHATSAPP_COMERCIAL = '5565000000000';
+const texto = encodeURIComponent('Olá, Vitor! Quero conhecer o piloto do KasKo (retornáveis e comodatos).');
+['ctaWhats', 'ctaWhats2'].forEach(id => {
+  document.getElementById(id).href = 'https://wa.me/' + WHATSAPP_COMERCIAL + '?text=' + texto;
+});
+</script>
+</body>
+</html>
