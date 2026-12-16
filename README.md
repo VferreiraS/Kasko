@@ -1,12 +1,16 @@
 # KasKo — retornáveis e comodatos
 
-**Saiba quanto do seu dinheiro está parado na rua, em caixas e cascos, e com qual cliente.**
+**Eu criei o KasKo para a distribuidora saber quanto do dinheiro dela está parado na rua em caixas, cascos e freezers — e com qual cliente.**
 
-KasKo é um web app para distribuidoras e comércios que deixam itens retornáveis ou em comodato com o cliente: caixas plásticas, vasilhames, paletes e freezers.
+Trabalho com estoque e conferência em Várzea Grande/Cuiabá e vi esse controle viver no caderno, na planilha e na memória do entregador. Por isso fiz um web app direto ao ponto para quem deixa item retornável ou em comodato com o cliente — caixa plástica, vasilhame, palete, freezer: você lança **Deixei** e **Recolhi**, vê o saldo em unidades e em reais e descobre quem está com item parado há 7, 15 ou 30 dias, mesmo sem internet.
 
-## O problema
+Feito para distribuidoras de **água, bebidas, gelo e hortifruti** — e para qualquer comércio que deixa item seu na mão do cliente e precisa dele de volta.
 
-O item sai na entrega e fica com o cliente. O controle costuma ser caderno, planilha ou a memória do entregador. Quando some, a empresa repõe — sem saber quanto perde por mês, nem com quem está. Uma caixa de R$ 35 que some por semana são mais de R$ 1.800 por ano.
+> **Status:** versão de teste, piloto por convite. Os dados ficam só no seu aparelho — faça backup toda semana. Quando o site estiver no ar: app em https://vferreiras.github.io/Kasko/ e página do projeto em https://vferreiras.github.io/Kasko/landing/
+
+## O problema que eu vi de perto
+
+O item sai na entrega e fica com o cliente. Quando some, a empresa repõe — sem saber quanto perde por mês, nem com quem está. Uma caixa de R$ 35 que some por semana são mais de R$ 1.800 por ano. O KasKo existe para essa conta aparecer antes de virar prejuízo.
 
 ## Funcionalidades (versão de teste)
 
@@ -67,4 +71,4 @@ tests/logica.test.js  teste de aceite da lógica
 
 ## Quem faz
 
-Vitor, de Várzea Grande/Cuiabá (MT) — experiência com estoque, conferência e depósito no varejo.
+Sou o Vitor, de Várzea Grande/Cuiabá (MT). Trabalho com estoque, conferência e depósito no varejo — o KasKo nasceu do que eu vi na operação, não de uma ideia de escritório. Se você tem distribuidora e quer testar no piloto, me chama.
