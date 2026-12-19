@@ -222,7 +222,7 @@ function renderClientes() {
   ligarBannerDemo();
   const desenhar = () => {
     const termo = document.getElementById('busca').value.trim().toLowerCase();
-    let lista = ativos.filter(c => c.nome.toLowerCase().includes(termo))
+    const lista = ativos.filter(c => c.nome.toLowerCase().includes(termo))
       .map(c => ({ c, r: saldoResumoCliente(c.id) }));
     lista.sort((a, b) => ordemClientes === 'antigo' ? b.r.maisAntigo - a.r.maisAntigo : b.r.centavos - a.r.centavos);
     document.getElementById('listaClientes').innerHTML = lista.length ? lista.map(({ c, r }) => `
