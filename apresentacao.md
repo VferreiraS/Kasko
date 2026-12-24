@@ -4,6 +4,7 @@
 > Vender dinheiro parado, não "controle".
 >
 > Preço (só na conversa, fora da landing): **piloto R$ 49/mês**; previsto **R$ 89/mês por empresa** quando tiver equipe e nuvem. Publicar preço só depois de 3 empresas pagarem e renovarem.
+> Condições: os valores acima são referência do piloto, não oferta aberta nesta página. As condições do piloto serão confirmadas no convite, antes de qualquer pagamento.
 
 ## Pitch de 30 segundos
 
@@ -63,6 +64,7 @@ Sim, depois da primeira abertura. O registro é feito no aparelho, na entrega, e
 
 Piloto: R$ 49/mês. Previsto com equipe e nuvem: R$ 89/mês por empresa.
 Se o KasKo evitar a perda de 2 caixas por mês, já se pagou no piloto.
+Condições do piloto serão confirmadas no convite, antes de qualquer pagamento.
 
 ## Versão pronta para WhatsApp
 

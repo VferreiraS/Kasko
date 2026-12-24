@@ -21,6 +21,7 @@ h1 .vermelho{color:var(--red2)}
 .sub{color:var(--mut);font-size:19px;line-height:1.55;margin:0 0 28px}
 .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:800;padding:16px 26px;border-radius:14px;margin:0 10px 12px 0;box-shadow:0 0 24px rgba(225,6,0,.4)}
 .btn.sec{background:transparent;border:1px solid var(--line);color:var(--txt);box-shadow:none}
+.btn[aria-disabled="true"]{box-shadow:none;cursor:default}
 section{padding:52px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(26px,3.6vw,38px);margin:0 0 14px}
 .lead{color:var(--mut);font-size:17px;line-height:1.6;max-width:720px}
@@ -62,7 +63,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mut);lin
     <h1>Saiba quanto do seu dinheiro está <span class="vermelho">parado na rua</span>, em caixas e cascos — e com qual cliente.</h1>
     <p class="sub">Caixa plástica, vasilhame, palete e freezer saem na entrega e somem no cliente. O KasKo registra o que você deixou e o que recolheu, e mostra o saldo de cada cliente em unidades e em reais.</p>
     <a class="btn" href="../">Testar demonstração</a>
-    <a class="btn sec" id="ctaWhats" href="#" target="_blank" rel="noopener">Piloto por convite — fale com a gente</a>
+    <span class="btn sec" aria-disabled="true">Piloto por convite — em breve</span>
     <p class="sub" style="font-size:14px">Funciona no celular, mesmo sem internet depois de abrir. Versão de teste: os dados ficam no aparelho, com backup exportável.</p>
   </div>
   <div class="fone" aria-label="Tela de demonstração do KasKo">
@@ -120,7 +121,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mut);lin
         <li>Login por entregador e gestor</li>
         <li>Relatórios por período</li>
       </ul>
-      <p>Hoje é <strong>piloto por convite</strong>: poucas empresas, acompanhamento de perto. Fale com a gente para entrar.</p></div>
+      <p>Hoje é <strong>piloto por convite</strong>: poucas empresas, acompanhamento de perto. Os convites ainda não estão abertos nesta página.</p></div>
   </div>
 </section>
 
@@ -130,29 +131,22 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mut);lin
   <details><summary>Onde ficam meus dados?</summary><p>Nesta versão, só no seu aparelho. Por isso o app pede backup toda semana: um arquivo que você exporta e guarda onde quiser. Nuvem está planejada, mas ainda não existe — não vamos fingir que existe.</p></details>
   <details><summary>E se eu perder o celular?</summary><p>Com o backup exportado, você restaura os dados em outro aparelho. Sem backup, os dados desta versão se perdem com o aparelho. É a limitação mais importante do piloto, e ela é dita antes, não depois.</p></details>
   <details><summary>Preciso trocar meu sistema/ERP?</summary><p>Não. O KasKo cuida só dos retornáveis e comodatos — a parte que costuma ficar na planilha ou no caderno. Ele não emite nota, não controla estoque e não substitui seu ERP.</p></details>
-  <details><summary>Quanto custa?</summary><p>O piloto é por convite e as condições são conversadas direto com você, sem pegadinha. Chame no WhatsApp.</p></details>
+  <details><summary>Quanto custa?</summary><p>O piloto é por convite e esta página não anuncia preço nem cobra nada. As condições do piloto serão confirmadas no convite, antes de qualquer pagamento.</p></details>
 </section>
 
 <section>
   <h2>Quem está por trás</h2>
   <p class="lead">O KasKo é feito pelo <strong>Vitor</strong>, de Várzea Grande/Cuiabá (MT), que trabalhou com estoque, conferência e depósito no varejo e viu de perto caixa e vasilhame sumirem sem ninguém saber com quem estavam. O piloto é acompanhado de perto, empresa por empresa.</p>
-  <a class="btn" id="ctaWhats2" href="#" target="_blank" rel="noopener">Falar com o Vitor no WhatsApp</a>
+  <span class="btn" aria-disabled="true">Piloto por convite — em breve</span>
   <a class="btn sec" href="../">Testar demonstração</a>
 </section>
 
 <footer>
-  <p><strong>Privacidade (simples):</strong> nesta versão, os dados que você cadastra ficam no seu aparelho. O KasKo não envia seus clientes, saldos ou fotos para servidor nenhum. O comprovante só sai do aparelho quando você abre o WhatsApp ou copia o texto.</p>
-  <p><strong>Termos (simples):</strong> versão de teste, oferecida como está, para piloto por convite. Faça backup dos seus dados. Funcionalidades planejadas (nuvem/equipe) não fazem parte desta versão e não têm data garantida.</p>
+  <p><strong>Privacidade (simples):</strong> nesta versão, os dados que você cadastra (empresa, clientes, movimentações e foto opcional de quem recebeu) ficam no seu aparelho, no navegador (IndexedDB), sem conta e sem envio para servidor do KasKo. O comprovante só sai do aparelho quando você abre o WhatsApp ou copia o texto; ao abrir o WhatsApp, vale a privacidade dele. Esta página é hospedada no GitHub Pages. O backup exportado é um arquivo JSON com seus dados e fotos, sem cifra: guarde-o em local seguro.</p>
+  <p><strong>Termos (simples):</strong> versão de teste, oferecida como está, para piloto por convite. Faça backup dos seus dados. Funcionalidades planejadas (nuvem/equipe) não fazem parte desta versão e não têm data garantida. As condições do piloto serão confirmadas no convite, antes de qualquer pagamento.</p>
+  <p><strong>Contato:</strong> o piloto é por convite e o canal comercial ainda não está publicado nesta página.</p>
   <p>KasKo · Várzea Grande/Cuiabá — MT</p>
 </footer>
 </div>
-<script>
-// EDITÁVEL: troque pelo WhatsApp comercial (55 + DDD + número).
-const WHATSAPP_COMERCIAL = '5565000000000';
-const texto = encodeURIComponent('Olá, Vitor! Quero conhecer o piloto do KasKo (retornáveis e comodatos).');
-['ctaWhats', 'ctaWhats2'].forEach(id => {
-  document.getElementById(id).href = 'https://wa.me/' + WHATSAPP_COMERCIAL + '?text=' + texto;
-});
-</script>
 </body>
 </html>

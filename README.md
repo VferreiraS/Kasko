@@ -30,7 +30,7 @@ Versão de teste, piloto por convite. **Os dados ficam só no aparelho** (Indexe
 
 ## Planos
 
-Piloto por convite — condições conversadas direto com cada empresa. A página pública não anuncia preço.
+Piloto por convite — a página pública não anuncia preço nem cobra nada. As condições do piloto serão confirmadas no convite, antes de qualquer pagamento.
 
 ## Como rodar
 
@@ -71,4 +71,4 @@ tests/logica.test.js  teste de aceite da lógica
 
 ## Quem faz
 
-Sou o Vitor, de Várzea Grande/Cuiabá (MT). Trabalho com estoque, conferência e depósito no varejo — o KasKo nasceu do que eu vi na operação, não de uma ideia de escritório. Se você tem distribuidora e quer testar no piloto, me chama.
+Sou o Vitor, de Várzea Grande/Cuiabá (MT). Trabalho com estoque, conferência e depósito no varejo — o KasKo nasceu do que eu vi na operação, não de uma ideia de escritório. O piloto é por convite; o canal comercial ainda não está publicado aqui.
