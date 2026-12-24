@@ -4,8 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0a0a">
-<meta name="description" content="KasKo — saiba quanto do seu dinheiro está parado na rua, em caixas e cascos, e com qual cliente.">
-<title>KasKo — seu dinheiro parado na rua, sob controle</title>
+<meta name="description" content="Controle caixas, cascos, paletes e freezers com cada cliente: saldo em unidades e reais, itens parados e comprovante. Piloto por convite.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://vferreiras.github.io/Kasko/landing/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="KasKo">
+<meta property="og:title" content="Controle de retornáveis e comodatos | KasKo">
+<meta property="og:description" content="Saiba quanto do seu dinheiro está parado na rua, em caixas e cascos — e com qual cliente. Piloto por convite.">
+<meta property="og:url" content="https://vferreiras.github.io/Kasko/landing/">
+<meta property="og:image" content="https://vferreiras.github.io/Kasko/landing/og-kasko.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KasKo — controle de retornáveis e comodatos: caixas, cascos, paletes e freezers com saldo por cliente">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Controle de retornáveis e comodatos | KasKo">
+<meta name="twitter:description" content="Saiba quanto do seu dinheiro está parado na rua, em caixas e cascos — e com qual cliente. Piloto por convite.">
+<meta name="twitter:image" content="https://vferreiras.github.io/Kasko/landing/og-kasko.svg">
+<meta name="twitter:image:alt" content="KasKo — controle de retornáveis e comodatos: caixas, cascos, paletes e freezers com saldo por cliente">
+<title>Controle de retornáveis e comodatos | KasKo</title>
 <link rel="icon" href="../icons/kasko.svg" type="image/svg+xml">
 <style>
 :root{--bg:#0a0a0a;--card:#161616;--card2:#1f1f1f;--txt:#f5f5f5;--mut:#a3a3a3;--red:#e10600;--red2:#ff2a1f;--line:#2a2a2a;--warn:#f59e0b}
@@ -34,7 +51,7 @@ h2{font-size:clamp(26px,3.6vw,38px);margin:0 0 14px}
 .fone{width:300px;max-width:88vw;margin:0 auto;background:#111;border:2px solid #333;border-radius:38px;padding:14px;box-shadow:0 30px 70px rgba(0,0,0,.65)}
 .tela{background:#0a0a0a;border-radius:26px;padding:18px 16px;min-height:520px}
 .tela .faixa{background:#2a1503;color:#fbbf24;font-size:11px;text-align:center;border-radius:8px;padding:6px;margin-bottom:14px}
-.tela h4{margin:0 0 12px;font-size:19px}
+.tela .tela-titulo{margin:0 0 12px;font-size:19px;font-weight:800}
 .mini{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;margin-bottom:10px}
 .mini small{color:var(--mut);display:block}
 .mini .n{font-size:27px;font-weight:900}
@@ -49,27 +66,44 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 summary{font-weight:800;cursor:pointer}
 details p{color:var(--mut);line-height:1.6}
 footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mut);line-height:1.7;font-size:14px}
+.migalhas{color:var(--mut);font-size:14px;padding:4px 0 0}
+.migalhas a{color:var(--mut)}
+.migalhas [aria-current]{color:var(--txt)}
+.rodape-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 18px;padding:0;list-style:none}
+.rodape-links a{color:var(--txt)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--red2);outline-offset:3px}
+.barra-fixa{display:none}
+@media(max-width:820px){
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+.barra-fixa{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.96);border-top:1px solid var(--line)}
+.barra-fixa a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:14px 8px;border-radius:12px;background:var(--red);color:#fff}
+.barra-fixa a.sec{background:transparent;border:1px solid var(--line);color:var(--txt)}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <div class="marca"><span class="logo">K</span> KasKo</div>
-  <a class="btn sec" style="margin:0" href="../">Abrir o app</a>
+  <div class="marca"><span class="logo" aria-hidden="true">K</span> KasKo</div>
+  <a class="btn sec" style="margin:0" href="../" aria-label="Abrir o app KasKo (demonstração)">Abrir o app</a>
 </header>
+<nav class="migalhas" aria-label="Você está aqui">
+  <a href="../">KasKo (app)</a> <span aria-hidden="true">›</span> <span aria-current="page">Controle de retornáveis e comodatos</span>
+</nav>
+<main>
 
 <div class="hero">
   <div>
     <h1>Saiba quanto do seu dinheiro está <span class="vermelho">parado na rua</span>, em caixas e cascos — e com qual cliente.</h1>
     <p class="sub">Caixa plástica, vasilhame, palete e freezer saem na entrega e somem no cliente. O KasKo registra o que você deixou e o que recolheu, e mostra o saldo de cada cliente em unidades e em reais.</p>
-    <a class="btn" href="../">Testar demonstração</a>
-    <span class="btn sec" aria-disabled="true">Piloto por convite — em breve</span>
+    <a class="btn" href="../">Testar demonstração do KasKo</a>
+    <a class="btn sec" href="#piloto">Piloto por convite — em breve</a>
     <p class="sub" style="font-size:14px">Funciona no celular, mesmo sem internet depois de abrir. Versão de teste: os dados ficam no aparelho, com backup exportável.</p>
   </div>
-  <div class="fone" aria-label="Tela de demonstração do KasKo">
+  <div class="fone" role="img" aria-label="Tela de demonstração do KasKo com dados fictícios: 186 itens com clientes, R$ 6.510,00 em reposição e 5 itens parados há mais de 30 dias">
     <div class="tela">
       <div class="faixa">Dados fictícios — demonstração</div>
-      <h4>Na rua agora</h4>
+      <p class="tela-titulo">Na rua agora</p>
       <div class="mini"><small>Itens com clientes</small><div class="n">186</div><small>R$ 6.510,00 em reposição</small></div>
       <div class="mini"><small>Parados há 30+ dias</small><div class="n" style="color:var(--red2)">5</div><small>hora de cobrar a devolução</small></div>
       <div class="mini linha"><span><strong>Mercado Bom Preço</strong><small>Caixa plástica</small></span><span style="text-align:right"><strong>14 un</strong><br><span class="tag">5 há 35 dias</span></span></div>
@@ -84,7 +118,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mut);lin
   <p class="lead">Se a resposta está num caderno — ou na memória do entregador — parte do seu dinheiro está parada na rua sem você saber onde. Uma caixa de R$ 35 que some por semana são mais de R$ 1.800 por ano. O KasKo transforma isso em número, por cliente.</p>
 </section>
 
-<section>
+<section id="como-funciona">
   <h2>Como funciona</h2>
   <div class="grade">
     <div class="card"><div class="passo">PASSO 1</div><h3>Deixei</h3><p>Na entrega, registre quantas caixas, cascos ou freezers ficaram com o cliente. Leva segundos, funciona offline.</p></div>
@@ -93,7 +127,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mut);lin
   </div>
 </section>
 
-<section>
+<section id="para-quem">
   <h2>Para quem é</h2>
   <p class="lead">Distribuidoras e comércios que deixam item retornável ou comodato com o cliente:</p>
   <ul class="lista">
@@ -125,7 +159,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mut);lin
   </div>
 </section>
 
-<section>
+<section id="perguntas-frequentes">
   <h2>Perguntas diretas</h2>
   <details><summary>Funciona sem internet?</summary><p>Sim, depois da primeira abertura. O registro na entrega é feito no aparelho e fica salvo nele. Você pode instalar na tela inicial do celular.</p></details>
   <details><summary>Onde ficam meus dados?</summary><p>Nesta versão, só no seu aparelho. Por isso o app pede backup toda semana: um arquivo que você exporta e guarda onde quiser. Nuvem está planejada, mas ainda não existe — não vamos fingir que existe.</p></details>
@@ -134,19 +168,113 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mut);lin
   <details><summary>Quanto custa?</summary><p>O piloto é por convite e esta página não anuncia preço nem cobra nada. As condições do piloto serão confirmadas no convite, antes de qualquer pagamento.</p></details>
 </section>
 
-<section>
+<section id="piloto">
   <h2>Quem está por trás</h2>
   <p class="lead">O KasKo é feito pelo <strong>Vitor</strong>, de Várzea Grande/Cuiabá (MT), que trabalhou com estoque, conferência e depósito no varejo e viu de perto caixa e vasilhame sumirem sem ninguém saber com quem estavam. O piloto é acompanhado de perto, empresa por empresa.</p>
   <span class="btn" aria-disabled="true">Piloto por convite — em breve</span>
-  <a class="btn sec" href="../">Testar demonstração</a>
+  <a class="btn sec" href="../">Testar demonstração do KasKo</a>
 </section>
+</main>
 
 <footer>
-  <p><strong>Privacidade (simples):</strong> nesta versão, os dados que você cadastra (empresa, clientes, movimentações e foto opcional de quem recebeu) ficam no seu aparelho, no navegador (IndexedDB), sem conta e sem envio para servidor do KasKo. O comprovante só sai do aparelho quando você abre o WhatsApp ou copia o texto; ao abrir o WhatsApp, vale a privacidade dele. Esta página é hospedada no GitHub Pages. O backup exportado é um arquivo JSON com seus dados e fotos, sem cifra: guarde-o em local seguro.</p>
-  <p><strong>Termos (simples):</strong> versão de teste, oferecida como está, para piloto por convite. Faça backup dos seus dados. Funcionalidades planejadas (nuvem/equipe) não fazem parte desta versão e não têm data garantida. As condições do piloto serão confirmadas no convite, antes de qualquer pagamento.</p>
-  <p><strong>Contato:</strong> o piloto é por convite e o canal comercial ainda não está publicado nesta página.</p>
+  <nav aria-label="Links do rodapé">
+    <ul class="rodape-links">
+      <li><a href="#como-funciona">Como funciona o controle de retornáveis</a></li>
+      <li><a href="#para-quem">Para quem é o KasKo</a></li>
+      <li><a href="#perguntas-frequentes">Perguntas frequentes sobre o KasKo</a></li>
+      <li><a href="#piloto">Piloto por convite do KasKo</a></li>
+      <li><a href="#privacidade">Privacidade do KasKo</a></li>
+      <li><a href="#termos">Termos do piloto do KasKo</a></li>
+      <li><a href="../">Testar demonstração do KasKo</a></li>
+    </ul>
+  </nav>
+  <p id="privacidade"><strong>Privacidade (simples):</strong> nesta versão, os dados que você cadastra (empresa, clientes, movimentações e foto opcional de quem recebeu) ficam no seu aparelho, no navegador (IndexedDB), sem conta e sem envio para servidor do KasKo. O comprovante só sai do aparelho quando você abre o WhatsApp ou copia o texto; ao abrir o WhatsApp, vale a privacidade dele. Esta página é hospedada no GitHub Pages. O backup exportado é um arquivo JSON com seus dados e fotos, sem cifra: guarde-o em local seguro.</p>
+  <p id="termos"><strong>Termos (simples):</strong> versão de teste, oferecida como está, para piloto por convite. Faça backup dos seus dados. Funcionalidades planejadas (nuvem/equipe) não fazem parte desta versão e não têm data garantida. As condições do piloto serão confirmadas no convite, antes de qualquer pagamento.</p>
+  <p id="contato"><strong>Contato:</strong> o piloto é por convite e o canal comercial ainda não está publicado nesta página.</p>
   <p>KasKo · Várzea Grande/Cuiabá — MT</p>
 </footer>
 </div>
+<nav class="barra-fixa" aria-label="Ações rápidas">
+  <a href="../">Testar demonstração</a>
+  <a class="sec" href="#piloto">Piloto por convite</a>
+</nav>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "KasKo (app)",
+          "item": "https://vferreiras.github.io/Kasko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Controle de retornáveis e comodatos",
+          "item": "https://vferreiras.github.io/Kasko/landing/"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "KasKo",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web (navegador do celular)",
+      "url": "https://vferreiras.github.io/Kasko/landing/",
+      "description": "Controle de caixas, cascos, paletes e freezers retornáveis e em comodato, com saldo por cliente em unidades e reais.",
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Funciona sem internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, depois da primeira abertura. O registro na entrega é feito no aparelho e fica salvo nele. Você pode instalar na tela inicial do celular."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde ficam meus dados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nesta versão, só no seu aparelho. Por isso o app pede backup toda semana: um arquivo que você exporta e guarda onde quiser. Nuvem está planejada, mas ainda não existe — não vamos fingir que existe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "E se eu perder o celular?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Com o backup exportado, você restaura os dados em outro aparelho. Sem backup, os dados desta versão se perdem com o aparelho. É a limitação mais importante do piloto, e ela é dita antes, não depois."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso trocar meu sistema/ERP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O KasKo cuida só dos retornáveis e comodatos — a parte que costuma ficar na planilha ou no caderno. Ele não emite nota, não controla estoque e não substitui seu ERP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto custa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O piloto é por convite e esta página não anuncia preço nem cobra nada. As condições do piloto serão confirmadas no convite, antes de qualquer pagamento."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </body>
 </html>

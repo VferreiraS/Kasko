@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="KasKo — controle de retornáveis e comodatos">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect x="72" y="72" width="120" height="120" rx="28" fill="#e10600"/>
+  <text x="132" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="76" font-weight="900" fill="#ffffff" text-anchor="middle">K</text>
+  <text x="220" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="64" font-weight="900" fill="#f5f5f5">KasKo</text>
+  <text x="72" y="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="62" font-weight="900" fill="#f5f5f5">Seu dinheiro parado na rua,</text>
+  <text x="72" y="378" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="62" font-weight="900" fill="#ff2a1f">sob controle.</text>
+  <text x="72" y="458" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="34" fill="#a3a3a3">Caixas, cascos, paletes e freezers — saldo por cliente,</text>
+  <text x="72" y="508" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="34" fill="#a3a3a3">em unidades e em reais.</text>
+  <rect x="72" y="540" width="300" height="52" rx="26" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="222" y="575" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="700" fill="#f5f5f5" text-anchor="middle">Piloto por convite</text>
+</svg>

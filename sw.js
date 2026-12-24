@@ -1,5 +1,5 @@
 // KasKo — funciona offline depois da primeira carga.
-const CACHE = 'kasko-v1';
+const CACHE = 'kasko-v2';
 const ARQUIVOS = ['./', 'index.html', 'css/app.css', 'js/logica.js', 'js/app.js', 'manifest.webmanifest', 'icons/kasko.svg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting()));
